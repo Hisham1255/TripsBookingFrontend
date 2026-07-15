@@ -1,4 +1,4 @@
-const BASE_URL = "http://localhost:5277";
+const BASE_URL = "https://tripsbooking.onrender.com";
 
 // http://172.18.4.4:5277
 // http://localhost:5277
